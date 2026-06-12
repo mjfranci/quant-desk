@@ -1,0 +1,27 @@
+{
+  "config": {
+    "markets": "{{USER_MARKETS}}",
+    "max_loss_threshold": "{{MAX_LOSS_THRESHOLD}}",
+    "position_size_limit": "{{POSITION_SIZE_LIMIT}}",
+    "dashboard_api_base": "{{DASHBOARD_API_BASE}}",
+    "discord_webhook_url": "{{DISCORD_WEBHOOK_URL}}"
+  },
+  "projects": [
+    {
+      "id": "eth-rsi-reversion",
+      "title": "ETH RSI Mean Reversion",
+      "type": "strategy-creation",
+      "stage": "02-intelligence",
+      "mode": "active",
+      "last-active": "2026-06-10 14:30:00"
+    },
+    {
+      "id": "sol-momentum-breakout",
+      "title": "SOL Momentum Breakout",
+      "type": "strategy-testing",
+      "stage": "03-synthesis",
+      "mode": "active",
+      "last-active": "2026-06-10 15:00:00"
+    }
+  ]
+}
